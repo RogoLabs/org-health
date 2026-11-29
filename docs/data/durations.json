@@ -1,7 +1,7 @@
 {
   "CNAPulse": {
     "CNA Anomaly Monitor - Every 3 Hours": {
-      "avg_seconds": 193.8,
+      "avg_seconds": 194.0,
       "max_seconds": 1265.0,
       "min_seconds": 86.0,
       "run_count": 92
@@ -15,10 +15,10 @@
   },
   "CNAScoreCard": {
     "Scheduled Data Pipeline": {
-      "avg_seconds": 288.3,
+      "avg_seconds": 288.6,
       "max_seconds": 885.0,
       "min_seconds": 192.0,
-      "run_count": 89
+      "run_count": 88
     },
     "github_actions in /. - Update #1732621760": {
       "avg_seconds": 41.0,
@@ -71,21 +71,21 @@
   },
   "CVE-Updates": {
     "pages build and deployment": {
-      "avg_seconds": 48.5,
+      "avg_seconds": 48.7,
       "max_seconds": 340.0,
       "min_seconds": 23.0,
       "run_count": 29
     },
     "CVE Update Report": {
-      "avg_seconds": 428.5,
-      "max_seconds": 1133.0,
+      "avg_seconds": 400.1,
+      "max_seconds": 801.0,
       "min_seconds": 291.0,
       "run_count": 28
     }
   },
   "CVEForecast": {
     "CVE Forecast Daily Update": {
-      "avg_seconds": 673.6,
+      "avg_seconds": 674.4,
       "max_seconds": 1642.0,
       "min_seconds": 402.0,
       "run_count": 34
@@ -159,15 +159,15 @@
   },
   "CVEMaps": {
     "Update CVE Map Data": {
-      "avg_seconds": 516.2,
+      "avg_seconds": 517.5,
       "max_seconds": 653.0,
       "min_seconds": 98.0,
-      "run_count": 77
+      "run_count": 80
     }
   },
   "CVETime": {
     "Update CVE Summary and Deploy": {
-      "avg_seconds": 414.5,
+      "avg_seconds": 411.8,
       "max_seconds": 506.0,
       "min_seconds": 298.0,
       "run_count": 30
@@ -175,7 +175,7 @@
   },
   "EPSS-History": {
     "Daily EPSS Download": {
-      "avg_seconds": 226.2,
+      "avg_seconds": 223.5,
       "max_seconds": 2672.0,
       "min_seconds": 55.0,
       "run_count": 31
@@ -183,10 +183,10 @@
   },
   "GhostCVEs": {
     "Deploy GitHub Pages Dashboard": {
-      "avg_seconds": 33.1,
+      "avg_seconds": 32.5,
       "max_seconds": 56.0,
       "min_seconds": 22.0,
-      "run_count": 16
+      "run_count": 15
     },
     "Ghost Hunter - Automated CVE Hunt": {
       "avg_seconds": 19335.5,
@@ -197,10 +197,10 @@
   },
   "RBP": {
     "Build and Deploy": {
-      "avg_seconds": 1186.1,
+      "avg_seconds": 1222.1,
       "max_seconds": 3434.0,
       "min_seconds": 338.0,
-      "run_count": 70
+      "run_count": 69
     },
     "Tests": {
       "avg_seconds": 106.5,
@@ -211,10 +211,10 @@
   },
   "SADP-Tracker": {
     "Update Data and Deploy SADP Tracker": {
-      "avg_seconds": 54.7,
-      "max_seconds": 229.0,
+      "avg_seconds": 51.2,
+      "max_seconds": 212.0,
       "min_seconds": 25.0,
-      "run_count": 81
+      "run_count": 80
     }
   },
   "VulnRadar": {
@@ -239,21 +239,21 @@
   },
   "VulnRadar-Demo": {
     "VulnRadar Notifications": {
-      "avg_seconds": 33.5,
+      "avg_seconds": 33.0,
       "max_seconds": 51.0,
       "min_seconds": 23.0,
-      "run_count": 67
+      "run_count": 66
     },
     "Update Vulnerability Radar Data": {
-      "avg_seconds": 529.8,
+      "avg_seconds": 531.1,
       "max_seconds": 797.0,
       "min_seconds": 386.0,
-      "run_count": 33
+      "run_count": 34
     }
   },
   "consensus-engine": {
     "Ingest & Compute Drift": {
-      "avg_seconds": 768.0,
+      "avg_seconds": 764.9,
       "max_seconds": 1773.0,
       "min_seconds": 615.0,
       "run_count": 83
@@ -261,36 +261,42 @@
   },
   "cve.icu": {
     "pages build and deployment": {
-      "avg_seconds": 25.3,
-      "max_seconds": 33.0,
-      "min_seconds": 21.0,
+      "avg_seconds": 25.7,
+      "max_seconds": 32.0,
+      "min_seconds": 18.0,
       "run_count": 50
     },
     "Build and Deploy CVE.ICU": {
-      "avg_seconds": 726.6,
-      "max_seconds": 1242.0,
-      "min_seconds": 592.0,
-      "run_count": 50
+      "avg_seconds": 713.6,
+      "max_seconds": 925.0,
+      "min_seconds": 568.0,
+      "run_count": 49
+    },
+    "Scheduled": {
+      "avg_seconds": 69.0,
+      "max_seconds": 69.0,
+      "min_seconds": 69.0,
+      "run_count": 1
     }
   },
   "cvefloodline.org": {
     "Deploy to GitHub Pages": {
-      "avg_seconds": 35.8,
+      "avg_seconds": 36.0,
       "max_seconds": 59.0,
       "min_seconds": 28.0,
       "run_count": 29
     },
     "Daily floodline update": {
-      "avg_seconds": 69.4,
+      "avg_seconds": 69.2,
       "max_seconds": 123.0,
       "min_seconds": 52.0,
-      "run_count": 23
+      "run_count": 24
     },
     "CI": {
-      "avg_seconds": 18.8,
+      "avg_seconds": 18.7,
       "max_seconds": 34.0,
       "min_seconds": 13.0,
-      "run_count": 28
+      "run_count": 27
     },
     "npm_and_yarn in /web - Update #1731391600": {
       "avg_seconds": 50.0,
@@ -391,18 +397,18 @@
       "run_count": 30
     },
     "Update Org Health Data": {
-      "avg_seconds": 128.6,
+      "avg_seconds": 127.2,
       "max_seconds": 203.0,
-      "min_seconds": 99.0,
+      "min_seconds": 86.0,
       "run_count": 28
     }
   },
   "patchthisapp": {
     "Update List": {
-      "avg_seconds": 182.4,
+      "avg_seconds": 181.0,
       "max_seconds": 345.0,
       "min_seconds": 90.0,
-      "run_count": 91
+      "run_count": 90
     },
     "pip in /. - Update #1722046344": {
       "avg_seconds": 42.0,
@@ -460,6 +466,42 @@
     }
   },
   "quarry": {
+    "cargo in /quarry/vulndb_seeds - Update #1737062799": {
+      "avg_seconds": 29.0,
+      "max_seconds": 29.0,
+      "min_seconds": 29.0,
+      "run_count": 1
+    },
+    "npm_and_yarn in /quarry/vulndb_seeds - Update #1737062806": {
+      "avg_seconds": 35.0,
+      "max_seconds": 35.0,
+      "min_seconds": 35.0,
+      "run_count": 1
+    },
+    "composer in /quarry/vulndb_seeds - Update #1737062811": {
+      "avg_seconds": 22.0,
+      "max_seconds": 22.0,
+      "min_seconds": 22.0,
+      "run_count": 1
+    },
+    "go_modules in /quarry/vulndb_seeds - Update #1737062813": {
+      "avg_seconds": 30.0,
+      "max_seconds": 30.0,
+      "min_seconds": 30.0,
+      "run_count": 1
+    },
+    "bundler in /quarry/vulndb_seeds - Update #1737062797": {
+      "avg_seconds": 27.0,
+      "max_seconds": 27.0,
+      "min_seconds": 27.0,
+      "run_count": 1
+    },
+    "pip in /quarry/vulndb_seeds - Update #1737062798": {
+      "avg_seconds": 38.0,
+      "max_seconds": 38.0,
+      "min_seconds": 38.0,
+      "run_count": 1
+    },
     "pip in /quarry/vulndb_seeds - Update #1721515765": {
       "avg_seconds": 45.0,
       "max_seconds": 45.0,
