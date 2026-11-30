@@ -1,38 +1,38 @@
 {
   "CNAPulse": {
-    "total": 93,
-    "success": 89,
+    "total": 90,
+    "success": 86,
     "failure": 4,
     "cancelled": 0,
-    "success_rate": 95.7
+    "success_rate": 95.6
   },
   "CNAScoreCard": {
-    "total": 96,
-    "success": 93,
+    "total": 94,
+    "success": 91,
     "failure": 3,
     "cancelled": 0,
-    "success_rate": 96.9
+    "success_rate": 96.8
   },
   "CVE-Updates": {
-    "total": 60,
-    "success": 58,
+    "total": 61,
+    "success": 60,
     "failure": 0,
-    "cancelled": 2,
-    "success_rate": 96.7
+    "cancelled": 1,
+    "success_rate": 98.4
   },
   "CVEForecast": {
     "total": 54,
-    "success": 48,
-    "failure": 6,
+    "success": 49,
+    "failure": 5,
     "cancelled": 0,
-    "success_rate": 88.9
+    "success_rate": 90.7
   },
   "CVEMaps": {
-    "total": 80,
-    "success": 74,
+    "total": 83,
+    "success": 77,
     "failure": 6,
     "cancelled": 0,
-    "success_rate": 92.5
+    "success_rate": 92.8
   },
   "CVETime": {
     "total": 30,
@@ -42,32 +42,32 @@
     "success_rate": 100.0
   },
   "EPSS-History": {
-    "total": 31,
-    "success": 30,
+    "total": 30,
+    "success": 29,
     "failure": 1,
     "cancelled": 0,
-    "success_rate": 96.8
+    "success_rate": 96.7
   },
   "GhostCVEs": {
-    "total": 32,
-    "success": 20,
+    "total": 31,
+    "success": 19,
     "failure": 2,
-    "cancelled": 9,
-    "success_rate": 62.5
+    "cancelled": 10,
+    "success_rate": 61.3
   },
   "RBP": {
-    "total": 73,
-    "success": 71,
-    "failure": 2,
+    "total": 70,
+    "success": 69,
+    "failure": 1,
     "cancelled": 0,
-    "success_rate": 97.3
+    "success_rate": 98.6
   },
   "SADP-Tracker": {
-    "total": 80,
-    "success": 75,
+    "total": 78,
+    "success": 73,
     "failure": 5,
     "cancelled": 0,
-    "success_rate": 93.8
+    "success_rate": 93.6
   },
   "VulnRadar": {
     "total": 100,
@@ -84,8 +84,8 @@
     "success_rate": 100.0
   },
   "consensus-engine": {
-    "total": 83,
-    "success": 83,
+    "total": 81,
+    "success": 81,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
