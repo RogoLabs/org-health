@@ -1,17 +1,17 @@
 {
   "CNAPulse": {
-    "total": 90,
-    "success": 86,
+    "total": 87,
+    "success": 83,
     "failure": 4,
     "cancelled": 0,
-    "success_rate": 95.6
+    "success_rate": 95.4
   },
   "CNAScoreCard": {
-    "total": 94,
-    "success": 91,
+    "total": 91,
+    "success": 88,
     "failure": 3,
     "cancelled": 0,
-    "success_rate": 96.8
+    "success_rate": 96.7
   },
   "CVE-Updates": {
     "total": 61,
@@ -22,17 +22,24 @@
   },
   "CVEForecast": {
     "total": 54,
-    "success": 49,
-    "failure": 5,
+    "success": 50,
+    "failure": 4,
     "cancelled": 0,
-    "success_rate": 90.7
+    "success_rate": 92.6
+  },
+  "CVEForecastBroke": {
+    "total": 2,
+    "success": 2,
+    "failure": 0,
+    "cancelled": 0,
+    "success_rate": 100.0
   },
   "CVEMaps": {
-    "total": 83,
-    "success": 77,
+    "total": 85,
+    "success": 79,
     "failure": 6,
     "cancelled": 0,
-    "success_rate": 92.8
+    "success_rate": 92.9
   },
   "CVETime": {
     "total": 30,
@@ -49,32 +56,32 @@
     "success_rate": 96.7
   },
   "GhostCVEs": {
-    "total": 31,
-    "success": 19,
+    "total": 30,
+    "success": 18,
     "failure": 2,
-    "cancelled": 10,
-    "success_rate": 61.3
+    "cancelled": 9,
+    "success_rate": 60.0
   },
   "RBP": {
-    "total": 70,
-    "success": 69,
+    "total": 66,
+    "success": 65,
     "failure": 1,
     "cancelled": 0,
-    "success_rate": 98.6
+    "success_rate": 98.5
   },
   "SADP-Tracker": {
-    "total": 78,
-    "success": 73,
+    "total": 76,
+    "success": 71,
     "failure": 5,
     "cancelled": 0,
-    "success_rate": 93.6
+    "success_rate": 93.4
   },
   "VulnRadar": {
     "total": 100,
-    "success": 6,
+    "success": 12,
     "failure": 0,
     "cancelled": 0,
-    "success_rate": 6.0
+    "success_rate": 12.0
   },
   "VulnRadar-Demo": {
     "total": 100,
@@ -84,8 +91,8 @@
     "success_rate": 100.0
   },
   "consensus-engine": {
-    "total": 81,
-    "success": 81,
+    "total": 78,
+    "success": 78,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
@@ -112,22 +119,22 @@
     "success_rate": 98.3
   },
   "patchthisapp": {
-    "total": 99,
-    "success": 91,
+    "total": 94,
+    "success": 86,
     "failure": 8,
     "cancelled": 0,
-    "success_rate": 91.9
+    "success_rate": 91.5
   },
   "quarry": {
-    "total": 31,
-    "success": 11,
-    "failure": 20,
+    "total": 25,
+    "success": 9,
+    "failure": 16,
     "cancelled": 0,
-    "success_rate": 35.5
+    "success_rate": 36.0
   },
   "rogolabs.net": {
-    "total": 7,
-    "success": 7,
+    "total": 8,
+    "success": 8,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0

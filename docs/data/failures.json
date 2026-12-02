@@ -80,6 +80,14 @@
     "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
   },
   {
+    "repo": "GhostCVEs",
+    "workflow": "Deploy GitHub Pages Dashboard",
+    "run_id": 44943178016,
+    "created_at": "2026-11-21T19:51:35Z",
+    "html_url": "https://github.com/RogoLabs/GhostCVEs/actions/runs/44943178016",
+    "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
+  },
+  {
     "repo": "CVEForecast",
     "workflow": "CVE Forecast Daily Update",
     "run_id": 44678847268,
@@ -149,14 +157,6 @@
     "run_id": 41384652415,
     "created_at": "2026-11-02T03:43:48Z",
     "html_url": "https://github.com/RogoLabs/CVEForecast/actions/runs/41384652415",
-    "error": "Process completed with exit code 1."
-  },
-  {
-    "repo": "CVEForecast",
-    "workflow": "CVE Forecast Daily Update",
-    "run_id": 41269973671,
-    "created_at": "2026-11-01T03:38:17Z",
-    "html_url": "https://github.com/RogoLabs/CVEForecast/actions/runs/41269973671",
     "error": "Process completed with exit code 1."
   }
 ]
