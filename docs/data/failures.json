@@ -120,6 +120,14 @@
     "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
   },
   {
+    "repo": "SADP-Tracker",
+    "workflow": "Update Data and Deploy SADP Tracker",
+    "run_id": 44874008899,
+    "created_at": "2026-11-21T06:07:01Z",
+    "html_url": "https://github.com/RogoLabs/SADP-Tracker/actions/runs/44874008899",
+    "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
+  },
+  {
     "repo": "CVEForecast",
     "workflow": "CVE Forecast Daily Update",
     "run_id": 44678847268,
@@ -150,13 +158,5 @@
     "created_at": "2026-11-10T05:55:27Z",
     "html_url": "https://github.com/RogoLabs/CVEMaps/actions/runs/42765129309",
     "error": "Build failed! Check the logs for details."
-  },
-  {
-    "repo": "CNAScoreCard",
-    "workflow": "Scheduled Data Pipeline",
-    "run_id": 42555129435,
-    "created_at": "2026-11-09T03:12:49Z",
-    "html_url": "https://github.com/RogoLabs/CNAScoreCard/actions/runs/42555129435",
-    "error": "Timeout reached, aborting!"
   }
 ]

@@ -1,17 +1,17 @@
 {
   "CNAPulse": {
-    "total": 80,
-    "success": 77,
+    "total": 79,
+    "success": 76,
     "failure": 3,
     "cancelled": 0,
     "success_rate": 96.2
   },
   "CNAScoreCard": {
-    "total": 84,
-    "success": 81,
-    "failure": 3,
+    "total": 82,
+    "success": 80,
+    "failure": 2,
     "cancelled": 0,
-    "success_rate": 96.4
+    "success_rate": 97.6
   },
   "CVE-Updates": {
     "total": 58,
@@ -35,11 +35,11 @@
     "success_rate": 100.0
   },
   "CVEMaps": {
-    "total": 79,
-    "success": 74,
+    "total": 78,
+    "success": 73,
     "failure": 5,
     "cancelled": 0,
-    "success_rate": 93.7
+    "success_rate": 93.6
   },
   "CVETime": {
     "total": 30,
@@ -59,7 +59,7 @@
     "total": 31,
     "success": 19,
     "failure": 2,
-    "cancelled": 10,
+    "cancelled": 9,
     "success_rate": 61.3
   },
   "RBP": {
@@ -70,11 +70,11 @@
     "success_rate": 98.2
   },
   "SADP-Tracker": {
-    "total": 66,
-    "success": 62,
+    "total": 65,
+    "success": 61,
     "failure": 4,
     "cancelled": 0,
-    "success_rate": 93.9
+    "success_rate": 93.8
   },
   "VulnRadar": {
     "total": 100,
@@ -91,18 +91,18 @@
     "success_rate": 100.0
   },
   "consensus-engine": {
-    "total": 71,
-    "success": 71,
+    "total": 70,
+    "success": 70,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
   },
   "cve.icu": {
     "total": 100,
-    "success": 99,
+    "success": 100,
     "failure": 0,
     "cancelled": 0,
-    "success_rate": 99.0
+    "success_rate": 100.0
   },
   "cvefloodline.org": {
     "total": 100,
@@ -119,22 +119,22 @@
     "success_rate": 98.2
   },
   "patchthisapp": {
-    "total": 93,
-    "success": 85,
+    "total": 89,
+    "success": 81,
     "failure": 8,
     "cancelled": 0,
-    "success_rate": 91.4
+    "success_rate": 91.0
   },
   "quarry": {
-    "total": 25,
-    "success": 9,
+    "total": 24,
+    "success": 8,
     "failure": 16,
     "cancelled": 0,
-    "success_rate": 36.0
+    "success_rate": 33.3
   },
   "rogolabs.net": {
-    "total": 6,
-    "success": 6,
+    "total": 5,
+    "success": 5,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
