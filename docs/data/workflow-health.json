@@ -1,14 +1,14 @@
 {
   "CNAPulse": {
-    "total": 79,
-    "success": 76,
+    "total": 77,
+    "success": 74,
     "failure": 3,
     "cancelled": 0,
-    "success_rate": 96.2
+    "success_rate": 96.1
   },
   "CNAScoreCard": {
-    "total": 82,
-    "success": 80,
+    "total": 83,
+    "success": 81,
     "failure": 2,
     "cancelled": 0,
     "success_rate": 97.6
@@ -21,11 +21,11 @@
     "success_rate": 100.0
   },
   "CVEForecast": {
-    "total": 46,
-    "success": 44,
+    "total": 44,
+    "success": 42,
     "failure": 2,
     "cancelled": 0,
-    "success_rate": 95.7
+    "success_rate": 95.5
   },
   "CVEForecastBroke": {
     "total": 2,
@@ -35,11 +35,11 @@
     "success_rate": 100.0
   },
   "CVEMaps": {
-    "total": 78,
-    "success": 73,
-    "failure": 5,
+    "total": 76,
+    "success": 72,
+    "failure": 4,
     "cancelled": 0,
-    "success_rate": 93.6
+    "success_rate": 94.7
   },
   "CVETime": {
     "total": 30,
@@ -49,29 +49,29 @@
     "success_rate": 100.0
   },
   "EPSS-History": {
-    "total": 30,
-    "success": 29,
+    "total": 29,
+    "success": 28,
     "failure": 1,
     "cancelled": 0,
-    "success_rate": 96.7
+    "success_rate": 96.6
   },
   "GhostCVEs": {
     "total": 31,
     "success": 19,
     "failure": 2,
-    "cancelled": 9,
+    "cancelled": 10,
     "success_rate": 61.3
   },
   "RBP": {
-    "total": 57,
-    "success": 56,
+    "total": 55,
+    "success": 54,
     "failure": 1,
     "cancelled": 0,
     "success_rate": 98.2
   },
   "SADP-Tracker": {
-    "total": 65,
-    "success": 61,
+    "total": 64,
+    "success": 60,
     "failure": 4,
     "cancelled": 0,
     "success_rate": 93.8
@@ -99,10 +99,10 @@
   },
   "cve.icu": {
     "total": 100,
-    "success": 100,
+    "success": 99,
     "failure": 0,
     "cancelled": 0,
-    "success_rate": 100.0
+    "success_rate": 99.0
   },
   "cvefloodline.org": {
     "total": 100,
@@ -119,11 +119,11 @@
     "success_rate": 98.2
   },
   "patchthisapp": {
-    "total": 89,
-    "success": 81,
+    "total": 86,
+    "success": 78,
     "failure": 8,
     "cancelled": 0,
-    "success_rate": 91.0
+    "success_rate": 90.7
   },
   "quarry": {
     "total": 24,

@@ -104,6 +104,14 @@
     "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
   },
   {
+    "repo": "cve.icu",
+    "workflow": "Build and Deploy CVE.ICU",
+    "run_id": 45225151522,
+    "created_at": "2026-11-23T17:12:46Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/45225151522",
+    "error": "Process completed with exit code 1."
+  },
+  {
     "repo": "CNAScoreCard",
     "workflow": "Scheduled Data Pipeline",
     "run_id": 45110781922,
@@ -149,14 +157,6 @@
     "run_id": 43369333874,
     "created_at": "2026-11-13T05:02:11Z",
     "html_url": "https://github.com/RogoLabs/CVEMaps/actions/runs/43369333874",
-    "error": "Build failed! Check the logs for details."
-  },
-  {
-    "repo": "CVEMaps",
-    "workflow": "Update CVE Map Data",
-    "run_id": 42765129309,
-    "created_at": "2026-11-10T05:55:27Z",
-    "html_url": "https://github.com/RogoLabs/CVEMaps/actions/runs/42765129309",
     "error": "Build failed! Check the logs for details."
   }
 ]
