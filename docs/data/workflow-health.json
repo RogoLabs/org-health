@@ -1,14 +1,14 @@
 {
   "CNAPulse": {
-    "total": 77,
-    "success": 74,
+    "total": 75,
+    "success": 72,
     "failure": 3,
     "cancelled": 0,
-    "success_rate": 96.1
+    "success_rate": 96.0
   },
   "CNAScoreCard": {
-    "total": 83,
-    "success": 81,
+    "total": 82,
+    "success": 80,
     "failure": 2,
     "cancelled": 0,
     "success_rate": 97.6
@@ -28,18 +28,18 @@
     "success_rate": 95.5
   },
   "CVEForecastBroke": {
-    "total": 2,
-    "success": 2,
+    "total": 3,
+    "success": 3,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
   },
   "CVEMaps": {
-    "total": 76,
-    "success": 72,
+    "total": 74,
+    "success": 70,
     "failure": 4,
     "cancelled": 0,
-    "success_rate": 94.7
+    "success_rate": 94.6
   },
   "CVETime": {
     "total": 30,
@@ -56,11 +56,11 @@
     "success_rate": 96.6
   },
   "GhostCVEs": {
-    "total": 31,
-    "success": 19,
+    "total": 30,
+    "success": 17,
     "failure": 2,
     "cancelled": 10,
-    "success_rate": 61.3
+    "success_rate": 56.7
   },
   "RBP": {
     "total": 55,
@@ -70,11 +70,11 @@
     "success_rate": 98.2
   },
   "SADP-Tracker": {
-    "total": 64,
-    "success": 60,
+    "total": 62,
+    "success": 58,
     "failure": 4,
     "cancelled": 0,
-    "success_rate": 93.8
+    "success_rate": 93.5
   },
   "VulnRadar": {
     "total": 100,
@@ -91,8 +91,8 @@
     "success_rate": 100.0
   },
   "consensus-engine": {
-    "total": 70,
-    "success": 70,
+    "total": 68,
+    "success": 68,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
@@ -119,11 +119,11 @@
     "success_rate": 98.2
   },
   "patchthisapp": {
-    "total": 86,
-    "success": 78,
+    "total": 85,
+    "success": 77,
     "failure": 8,
     "cancelled": 0,
-    "success_rate": 90.7
+    "success_rate": 90.6
   },
   "quarry": {
     "total": 24,
