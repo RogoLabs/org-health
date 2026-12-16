@@ -1,17 +1,17 @@
 {
   "CNAPulse": {
-    "total": 69,
-    "success": 66,
+    "total": 67,
+    "success": 64,
     "failure": 3,
     "cancelled": 0,
-    "success_rate": 95.7
+    "success_rate": 95.5
   },
   "CNAScoreCard": {
-    "total": 74,
-    "success": 72,
+    "total": 72,
+    "success": 70,
     "failure": 2,
     "cancelled": 0,
-    "success_rate": 97.3
+    "success_rate": 97.2
   },
   "CVE-Updates": {
     "total": 58,
@@ -21,11 +21,11 @@
     "success_rate": 100.0
   },
   "CVEForecast": {
-    "total": 44,
-    "success": 42,
+    "total": 48,
+    "success": 46,
     "failure": 2,
     "cancelled": 0,
-    "success_rate": 95.5
+    "success_rate": 95.8
   },
   "CVEForecastBroke": {
     "total": 3,
@@ -35,11 +35,11 @@
     "success_rate": 100.0
   },
   "CVEMaps": {
-    "total": 69,
-    "success": 66,
+    "total": 67,
+    "success": 64,
     "failure": 3,
     "cancelled": 0,
-    "success_rate": 95.7
+    "success_rate": 95.5
   },
   "CVETime": {
     "total": 30,
@@ -56,32 +56,32 @@
     "success_rate": 96.6
   },
   "GhostCVEs": {
-    "total": 31,
-    "success": 17,
+    "total": 30,
+    "success": 15,
     "failure": 2,
     "cancelled": 12,
-    "success_rate": 54.8
+    "success_rate": 50.0
   },
   "RBP": {
-    "total": 52,
-    "success": 51,
+    "total": 51,
+    "success": 50,
     "failure": 1,
     "cancelled": 0,
-    "success_rate": 98.1
+    "success_rate": 98.0
   },
   "SADP-Tracker": {
-    "total": 57,
-    "success": 53,
+    "total": 55,
+    "success": 51,
     "failure": 4,
     "cancelled": 0,
-    "success_rate": 93.0
+    "success_rate": 92.7
   },
   "VulnRadar": {
     "total": 100,
-    "success": 12,
+    "success": 14,
     "failure": 0,
     "cancelled": 0,
-    "success_rate": 12.0
+    "success_rate": 14.0
   },
   "VulnRadar-Demo": {
     "total": 100,
@@ -91,18 +91,18 @@
     "success_rate": 100.0
   },
   "consensus-engine": {
-    "total": 62,
-    "success": 62,
+    "total": 60,
+    "success": 60,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
   },
   "cve.icu": {
     "total": 100,
-    "success": 98,
+    "success": 100,
     "failure": 0,
     "cancelled": 0,
-    "success_rate": 98.0
+    "success_rate": 100.0
   },
   "cvefloodline.org": {
     "total": 92,
@@ -119,22 +119,22 @@
     "success_rate": 98.2
   },
   "patchthisapp": {
-    "total": 81,
-    "success": 74,
+    "total": 77,
+    "success": 70,
     "failure": 7,
     "cancelled": 0,
-    "success_rate": 91.4
+    "success_rate": 90.9
   },
   "quarry": {
-    "total": 30,
-    "success": 10,
-    "failure": 20,
+    "total": 24,
+    "success": 8,
+    "failure": 16,
     "cancelled": 0,
     "success_rate": 33.3
   },
   "rogolabs.net": {
-    "total": 5,
-    "success": 5,
+    "total": 6,
+    "success": 6,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
