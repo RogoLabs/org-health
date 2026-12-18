@@ -2,18 +2,18 @@
   {
     "repo": "cve.icu",
     "workflow": "CI Tests",
-    "run_id": 49939802777,
-    "created_at": "2026-12-17T00:17:00Z",
-    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/49939802777",
-    "error": "Unknown error"
+    "run_id": 50096537812,
+    "created_at": "2026-12-17T16:07:27Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/50096537812",
+    "error": "Process completed with exit code 1."
   },
   {
     "repo": "cve.icu",
-    "workflow": "pages build and deployment",
-    "run_id": 49159194867,
-    "created_at": "2026-12-13T20:22:48Z",
-    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/49159194867",
-    "error": "Deployment failed, try again later."
+    "workflow": "CI Tests",
+    "run_id": 50095843818,
+    "created_at": "2026-12-17T16:03:48Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/50095843818",
+    "error": "Process completed with exit code 1."
   },
   {
     "repo": "RBP",

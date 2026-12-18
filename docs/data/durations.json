@@ -1,7 +1,7 @@
 {
   "CNAPulse": {
     "CNA Anomaly Monitor - Every 3 Hours": {
-      "avg_seconds": 180.9,
+      "avg_seconds": 180.3,
       "max_seconds": 273.0,
       "min_seconds": 94.0,
       "run_count": 68
@@ -14,6 +14,12 @@
     }
   },
   "CNAScoreCard": {
+    "Scheduled Data Pipeline": {
+      "avg_seconds": 288.6,
+      "max_seconds": 510.0,
+      "min_seconds": 192.0,
+      "run_count": 67
+    },
     "github_actions in /. - Update #1798256022": {
       "avg_seconds": 40.0,
       "max_seconds": 40.0,
@@ -25,12 +31,6 @@
       "max_seconds": 56.0,
       "min_seconds": 56.0,
       "run_count": 1
-    },
-    "Scheduled Data Pipeline": {
-      "avg_seconds": 285.6,
-      "max_seconds": 510.0,
-      "min_seconds": 192.0,
-      "run_count": 65
     },
     "github_actions in /. - Update #1776725521": {
       "avg_seconds": 48.0,
@@ -83,13 +83,13 @@
   },
   "CVE-Updates": {
     "pages build and deployment": {
-      "avg_seconds": 37.4,
+      "avg_seconds": 37.6,
       "max_seconds": 318.0,
       "min_seconds": 21.0,
       "run_count": 30
     },
     "CVE Update Report": {
-      "avg_seconds": 414.4,
+      "avg_seconds": 414.5,
       "max_seconds": 611.0,
       "min_seconds": 287.0,
       "run_count": 30
@@ -97,7 +97,7 @@
   },
   "CVEForecast": {
     "CVE Forecast Daily Update": {
-      "avg_seconds": 643.9,
+      "avg_seconds": 639.9,
       "max_seconds": 934.0,
       "min_seconds": 413.0,
       "run_count": 33
@@ -171,10 +171,10 @@
   },
   "CVEForecastBroke": {
     "Scheduled": {
-      "avg_seconds": 51.0,
-      "max_seconds": 51.0,
+      "avg_seconds": 60.0,
+      "max_seconds": 69.0,
       "min_seconds": 51.0,
-      "run_count": 1
+      "run_count": 2
     },
     "Graph Update: pip in /. #1744459886": {
       "avg_seconds": 51.0,
@@ -191,15 +191,15 @@
   },
   "CVEMaps": {
     "Update CVE Map Data": {
-      "avg_seconds": 571.0,
+      "avg_seconds": 575.0,
       "max_seconds": 796.0,
       "min_seconds": 369.0,
-      "run_count": 68
+      "run_count": 69
     }
   },
   "CVETime": {
     "Update CVE Summary and Deploy": {
-      "avg_seconds": 417.7,
+      "avg_seconds": 416.9,
       "max_seconds": 550.0,
       "min_seconds": 282.0,
       "run_count": 30
@@ -207,15 +207,15 @@
   },
   "EPSS-History": {
     "Daily EPSS Download": {
-      "avg_seconds": 77.2,
-      "max_seconds": 160.0,
+      "avg_seconds": 75.6,
+      "max_seconds": 148.0,
       "min_seconds": 55.0,
       "run_count": 30
     }
   },
   "GhostCVEs": {
     "Deploy GitHub Pages Dashboard": {
-      "avg_seconds": 29.0,
+      "avg_seconds": 29.5,
       "max_seconds": 37.0,
       "min_seconds": 22.0,
       "run_count": 15
@@ -229,18 +229,18 @@
   },
   "RBP": {
     "Build and Deploy": {
-      "avg_seconds": 1489.5,
+      "avg_seconds": 1487.6,
       "max_seconds": 3434.0,
       "min_seconds": 605.0,
-      "run_count": 51
+      "run_count": 52
     }
   },
   "SADP-Tracker": {
     "Update Data and Deploy SADP Tracker": {
-      "avg_seconds": 56.8,
+      "avg_seconds": 59.9,
       "max_seconds": 249.0,
       "min_seconds": 25.0,
-      "run_count": 57
+      "run_count": 58
     }
   },
   "VulnRadar": {
@@ -277,13 +277,13 @@
   },
   "VulnRadar-Demo": {
     "VulnRadar Notifications": {
-      "avg_seconds": 36.4,
+      "avg_seconds": 36.8,
       "max_seconds": 59.0,
       "min_seconds": 26.0,
       "run_count": 67
     },
     "Update Vulnerability Radar Data": {
-      "avg_seconds": 541.8,
+      "avg_seconds": 557.8,
       "max_seconds": 865.0,
       "min_seconds": 373.0,
       "run_count": 33
@@ -291,38 +291,62 @@
   },
   "consensus-engine": {
     "Ingest & Compute Drift": {
-      "avg_seconds": 775.9,
+      "avg_seconds": 776.8,
       "max_seconds": 1185.0,
       "min_seconds": 615.0,
-      "run_count": 62
+      "run_count": 63
     }
   },
   "cve.icu": {
     "pages build and deployment": {
-      "avg_seconds": 28.8,
-      "max_seconds": 52.0,
-      "min_seconds": 20.0,
-      "run_count": 49
+      "avg_seconds": 35.5,
+      "max_seconds": 63.0,
+      "min_seconds": 23.0,
+      "run_count": 48
     },
     "Build and Deploy CVE.ICU": {
-      "avg_seconds": 738.5,
-      "max_seconds": 1111.0,
-      "min_seconds": 596.0,
-      "run_count": 50
+      "avg_seconds": 812.1,
+      "max_seconds": 1583.0,
+      "min_seconds": 207.0,
+      "run_count": 48
+    },
+    "Push on main": {
+      "avg_seconds": 67.0,
+      "max_seconds": 67.0,
+      "min_seconds": 67.0,
+      "run_count": 1
     },
     "CI Tests": {
-      "avg_seconds": 43.0,
-      "max_seconds": 43.0,
-      "min_seconds": 43.0,
+      "avg_seconds": 98.0,
+      "max_seconds": 116.0,
+      "min_seconds": 80.0,
+      "run_count": 2
+    },
+    "PR #35": {
+      "avg_seconds": 64.0,
+      "max_seconds": 64.0,
+      "min_seconds": 64.0,
       "run_count": 1
     }
   },
   "cvefloodline.org": {
     "CI": {
-      "avg_seconds": 19.1,
+      "avg_seconds": 19.4,
       "max_seconds": 41.0,
       "min_seconds": 13.0,
-      "run_count": 20
+      "run_count": 23
+    },
+    "Deploy to GitHub Pages": {
+      "avg_seconds": 36.6,
+      "max_seconds": 66.0,
+      "min_seconds": 28.0,
+      "run_count": 33
+    },
+    "Daily floodline update": {
+      "avg_seconds": 68.6,
+      "max_seconds": 118.0,
+      "min_seconds": 48.0,
+      "run_count": 28
     },
     "github_actions in /. - Update #1796628895": {
       "avg_seconds": 40.0,
@@ -341,18 +365,6 @@
       "max_seconds": 71.0,
       "min_seconds": 71.0,
       "run_count": 1
-    },
-    "Deploy to GitHub Pages": {
-      "avg_seconds": 35.7,
-      "max_seconds": 49.0,
-      "min_seconds": 28.0,
-      "run_count": 32
-    },
-    "Daily floodline update": {
-      "avg_seconds": 70.7,
-      "max_seconds": 123.0,
-      "min_seconds": 48.0,
-      "run_count": 29
     },
     "github_actions in /. - Update #1774986023": {
       "avg_seconds": 35.0,
@@ -413,24 +425,6 @@
       "max_seconds": 61.0,
       "min_seconds": 61.0,
       "run_count": 1
-    },
-    "pip in /pipeline - Update #1715401422": {
-      "avg_seconds": 56.0,
-      "max_seconds": 56.0,
-      "min_seconds": 56.0,
-      "run_count": 1
-    },
-    "github_actions in /. - Update #1715401420": {
-      "avg_seconds": 42.0,
-      "max_seconds": 42.0,
-      "min_seconds": 42.0,
-      "run_count": 1
-    },
-    "npm_and_yarn in /web - Update #1715401427": {
-      "avg_seconds": 64.0,
-      "max_seconds": 64.0,
-      "min_seconds": 64.0,
-      "run_count": 1
     }
   },
   "org-health": {
@@ -441,18 +435,18 @@
       "run_count": 29
     },
     "Update Org Health Data": {
-      "avg_seconds": 115.0,
+      "avg_seconds": 114.2,
       "max_seconds": 163.0,
       "min_seconds": 86.0,
-      "run_count": 28
+      "run_count": 29
     }
   },
   "patchthisapp": {
     "Update List": {
-      "avg_seconds": 230.0,
+      "avg_seconds": 227.7,
       "max_seconds": 1886.0,
       "min_seconds": 90.0,
-      "run_count": 69
+      "run_count": 71
     },
     "github_actions in /. - Update #1786237217": {
       "avg_seconds": 36.0,
@@ -656,17 +650,23 @@
     }
   },
   "rogolabs.net": {
-    "Check Links": {
-      "avg_seconds": 11.8,
-      "max_seconds": 14.0,
-      "min_seconds": 11.0,
-      "run_count": 4
-    },
     "Deploy to GitHub Pages": {
-      "avg_seconds": 36.0,
-      "max_seconds": 36.0,
-      "min_seconds": 36.0,
-      "run_count": 1
+      "avg_seconds": 30.4,
+      "max_seconds": 44.0,
+      "min_seconds": 17.0,
+      "run_count": 5
+    },
+    "Lighthouse Audit": {
+      "avg_seconds": 61.5,
+      "max_seconds": 65.0,
+      "min_seconds": 58.0,
+      "run_count": 2
+    },
+    "Check Links": {
+      "avg_seconds": 13.6,
+      "max_seconds": 21.0,
+      "min_seconds": 11.0,
+      "run_count": 5
     }
   }
 }
