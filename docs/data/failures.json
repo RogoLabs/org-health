@@ -2,6 +2,22 @@
   {
     "repo": "RBP",
     "workflow": "Tests",
+    "run_id": 50504900833,
+    "created_at": "2026-12-19T15:27:35Z",
+    "html_url": "https://github.com/RogoLabs/RBP/actions/runs/50504900833",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "RBP",
+    "workflow": "Tests",
+    "run_id": 50501995098,
+    "created_at": "2026-12-19T14:59:20Z",
+    "html_url": "https://github.com/RogoLabs/RBP/actions/runs/50501995098",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "RBP",
+    "workflow": "Tests",
     "run_id": 50459844863,
     "created_at": "2026-12-19T07:27:24Z",
     "html_url": "https://github.com/RogoLabs/RBP/actions/runs/50459844863",
@@ -142,21 +158,5 @@
     "created_at": "2026-11-21T06:07:01Z",
     "html_url": "https://github.com/RogoLabs/SADP-Tracker/actions/runs/44874008899",
     "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
-  },
-  {
-    "repo": "CVEForecast",
-    "workflow": "CVE Forecast Daily Update",
-    "run_id": 44678847268,
-    "created_at": "2026-11-20T05:06:58Z",
-    "html_url": "https://github.com/RogoLabs/CVEForecast/actions/runs/44678847268",
-    "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
-  },
-  {
-    "repo": "CVEMaps",
-    "workflow": "Update CVE Map Data",
-    "run_id": 44603446455,
-    "created_at": "2026-11-19T19:56:12Z",
-    "html_url": "https://github.com/RogoLabs/CVEMaps/actions/runs/44603446455",
-    "error": "Build failed! Check the logs for details."
   }
 ]

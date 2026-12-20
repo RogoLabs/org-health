@@ -1,14 +1,14 @@
 {
   "CNAPulse": {
-    "total": 70,
-    "success": 67,
+    "total": 72,
+    "success": 69,
     "failure": 3,
     "cancelled": 0,
-    "success_rate": 95.7
+    "success_rate": 95.8
   },
   "CNAScoreCard": {
-    "total": 78,
-    "success": 76,
+    "total": 77,
+    "success": 75,
     "failure": 2,
     "cancelled": 0,
     "success_rate": 97.4
@@ -22,10 +22,10 @@
   },
   "CVEForecast": {
     "total": 48,
-    "success": 46,
-    "failure": 2,
+    "success": 47,
+    "failure": 1,
     "cancelled": 0,
-    "success_rate": 95.8
+    "success_rate": 97.9
   },
   "CVEForecastBroke": {
     "total": 4,
@@ -35,11 +35,11 @@
     "success_rate": 100.0
   },
   "CVEMaps": {
-    "total": 70,
-    "success": 67,
-    "failure": 3,
+    "total": 72,
+    "success": 70,
+    "failure": 2,
     "cancelled": 0,
-    "success_rate": 95.7
+    "success_rate": 97.2
   },
   "CVETime": {
     "total": 30,
@@ -56,32 +56,32 @@
     "success_rate": 96.7
   },
   "GhostCVEs": {
-    "total": 32,
-    "success": 16,
+    "total": 31,
+    "success": 17,
     "failure": 2,
-    "cancelled": 13,
-    "success_rate": 50.0
+    "cancelled": 12,
+    "success_rate": 54.8
   },
   "RBP": {
-    "total": 54,
-    "success": 51,
-    "failure": 3,
+    "total": 66,
+    "success": 61,
+    "failure": 5,
     "cancelled": 0,
-    "success_rate": 94.4
+    "success_rate": 92.4
   },
   "SADP-Tracker": {
-    "total": 58,
-    "success": 54,
+    "total": 60,
+    "success": 56,
     "failure": 4,
     "cancelled": 0,
-    "success_rate": 93.1
+    "success_rate": 93.3
   },
   "VulnRadar": {
     "total": 100,
-    "success": 8,
+    "success": 7,
     "failure": 0,
     "cancelled": 0,
-    "success_rate": 8.0
+    "success_rate": 7.0
   },
   "VulnRadar-Demo": {
     "total": 100,
@@ -91,25 +91,25 @@
     "success_rate": 100.0
   },
   "consensus-engine": {
-    "total": 64,
-    "success": 64,
+    "total": 66,
+    "success": 66,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
   },
   "cve.icu": {
     "total": 100,
-    "success": 99,
+    "success": 100,
     "failure": 0,
     "cancelled": 0,
-    "success_rate": 99.0
+    "success_rate": 100.0
   },
   "cvefloodline.org": {
-    "total": 99,
-    "success": 96,
+    "total": 94,
+    "success": 92,
     "failure": 0,
-    "cancelled": 3,
-    "success_rate": 97.0
+    "cancelled": 2,
+    "success_rate": 97.9
   },
   "org-health": {
     "total": 59,
@@ -119,11 +119,11 @@
     "success_rate": 98.3
   },
   "patchthisapp": {
-    "total": 81,
-    "success": 76,
+    "total": 82,
+    "success": 77,
     "failure": 5,
     "cancelled": 0,
-    "success_rate": 93.8
+    "success_rate": 93.9
   },
   "quarry": {
     "total": 24,
