@@ -16,6 +16,54 @@
     "error": "Process completed with exit code 1."
   },
   {
+    "repo": "cve.icu",
+    "workflow": "CI Tests",
+    "run_id": 50688757078,
+    "created_at": "2026-12-20T22:29:40Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/50688757078",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "cve.icu",
+    "workflow": "CI Tests",
+    "run_id": 50688729798,
+    "created_at": "2026-12-20T22:29:24Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/50688729798",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "cve.icu",
+    "workflow": "CI Tests",
+    "run_id": 50684524165,
+    "created_at": "2026-12-20T21:49:29Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/50684524165",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "cve.icu",
+    "workflow": "CI Tests",
+    "run_id": 50684521907,
+    "created_at": "2026-12-20T21:49:27Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/50684521907",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "cve.icu",
+    "workflow": "CI Tests",
+    "run_id": 50684236935,
+    "created_at": "2026-12-20T21:46:40Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/50684236935",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "cve.icu",
+    "workflow": "CI Tests",
+    "run_id": 50684224925,
+    "created_at": "2026-12-20T21:46:34Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/50684224925",
+    "error": "Process completed with exit code 1."
+  },
+  {
     "repo": "RBP",
     "workflow": "Tests",
     "run_id": 50634916767,
@@ -109,54 +157,6 @@
     "run_id": 45408665249,
     "created_at": "2026-11-24T13:56:40Z",
     "html_url": "https://github.com/RogoLabs/CNAPulse/actions/runs/45408665249",
-    "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
-  },
-  {
-    "repo": "CNAPulse",
-    "workflow": "CNA Anomaly Monitor - Every 3 Hours",
-    "run_id": 45358200244,
-    "created_at": "2026-11-24T08:40:35Z",
-    "html_url": "https://github.com/RogoLabs/CNAPulse/actions/runs/45358200244",
-    "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
-  },
-  {
-    "repo": "CVEMaps",
-    "workflow": "Update CVE Map Data",
-    "run_id": 45355609981,
-    "created_at": "2026-11-24T08:22:54Z",
-    "html_url": "https://github.com/RogoLabs/CVEMaps/actions/runs/45355609981",
-    "error": "Build failed! Check the logs for details."
-  },
-  {
-    "repo": "CVEForecast",
-    "workflow": "CVE Forecast Daily Update",
-    "run_id": 45350926946,
-    "created_at": "2026-11-24T07:49:06Z",
-    "html_url": "https://github.com/RogoLabs/CVEForecast/actions/runs/45350926946",
-    "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
-  },
-  {
-    "repo": "CNAScoreCard",
-    "workflow": "Scheduled Data Pipeline",
-    "run_id": 45319989049,
-    "created_at": "2026-11-24T03:30:29Z",
-    "html_url": "https://github.com/RogoLabs/CNAScoreCard/actions/runs/45319989049",
-    "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
-  },
-  {
-    "repo": "EPSS-History",
-    "workflow": "Daily EPSS Download",
-    "run_id": 45302524936,
-    "created_at": "2026-11-24T01:06:46Z",
-    "html_url": "https://github.com/RogoLabs/EPSS-History/actions/runs/45302524936",
-    "error": "Process completed with exit code 1."
-  },
-  {
-    "repo": "CNAPulse",
-    "workflow": "CNA Anomaly Monitor - Every 3 Hours",
-    "run_id": 45288859827,
-    "created_at": "2026-11-23T23:26:40Z",
-    "html_url": "https://github.com/RogoLabs/CNAPulse/actions/runs/45288859827",
     "error": "Error: No artifacts named \"github-pages\" were found for this workflow run. Ensure artifacts are uploaded with actions/upload-artifact@v4 or later."
   }
 ]
