@@ -1,14 +1,14 @@
 {
   "CNAPulse": {
-    "total": 74,
+    "total": 73,
     "success": 73,
-    "failure": 1,
+    "failure": 0,
     "cancelled": 0,
-    "success_rate": 98.6
+    "success_rate": 100.0
   },
   "CNAScoreCard": {
-    "total": 85,
-    "success": 85,
+    "total": 84,
+    "success": 84,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
@@ -21,25 +21,25 @@
     "success_rate": 100.0
   },
   "CVEForecast": {
-    "total": 54,
-    "success": 53,
+    "total": 49,
+    "success": 48,
     "failure": 1,
     "cancelled": 0,
-    "success_rate": 98.1
+    "success_rate": 98.0
   },
   "CVEForecastBroke": {
-    "total": 4,
-    "success": 4,
+    "total": 5,
+    "success": 5,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
   },
   "CVEMaps": {
-    "total": 74,
+    "total": 73,
     "success": 73,
-    "failure": 1,
+    "failure": 0,
     "cancelled": 0,
-    "success_rate": 98.6
+    "success_rate": 100.0
   },
   "CVETime": {
     "total": 30,
@@ -49,32 +49,32 @@
     "success_rate": 100.0
   },
   "EPSS-History": {
-    "total": 30,
-    "success": 30,
+    "total": 29,
+    "success": 29,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
   },
   "GhostCVEs": {
-    "total": 44,
+    "total": 45,
     "success": 28,
     "failure": 1,
     "cancelled": 15,
-    "success_rate": 63.6
+    "success_rate": 62.2
   },
   "RBP": {
-    "total": 74,
-    "success": 67,
-    "failure": 7,
+    "total": 81,
+    "success": 70,
+    "failure": 11,
     "cancelled": 0,
-    "success_rate": 90.5
+    "success_rate": 86.4
   },
   "SADP-Tracker": {
     "total": 63,
-    "success": 60,
-    "failure": 3,
+    "success": 62,
+    "failure": 1,
     "cancelled": 0,
-    "success_rate": 95.2
+    "success_rate": 98.4
   },
   "VulnRadar": {
     "total": 100,
@@ -91,8 +91,8 @@
     "success_rate": 99.0
   },
   "consensus-engine": {
-    "total": 68,
-    "success": 68,
+    "total": 69,
+    "success": 69,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
@@ -119,11 +119,11 @@
     "success_rate": 98.3
   },
   "patchthisapp": {
-    "total": 84,
-    "success": 82,
-    "failure": 2,
+    "total": 82,
+    "success": 81,
+    "failure": 1,
     "cancelled": 0,
-    "success_rate": 97.6
+    "success_rate": 98.8
   },
   "quarry": {
     "total": 24,
