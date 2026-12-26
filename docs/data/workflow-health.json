@@ -7,8 +7,8 @@
     "success_rate": 100.0
   },
   "CNAScoreCard": {
-    "total": 84,
-    "success": 84,
+    "total": 83,
+    "success": 83,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
@@ -56,25 +56,25 @@
     "success_rate": 100.0
   },
   "GhostCVEs": {
-    "total": 45,
-    "success": 28,
-    "failure": 1,
-    "cancelled": 15,
-    "success_rate": 62.2
+    "total": 44,
+    "success": 30,
+    "failure": 0,
+    "cancelled": 14,
+    "success_rate": 68.2
   },
   "RBP": {
-    "total": 81,
-    "success": 70,
-    "failure": 11,
+    "total": 86,
+    "success": 74,
+    "failure": 12,
     "cancelled": 0,
-    "success_rate": 86.4
+    "success_rate": 86.0
   },
   "SADP-Tracker": {
-    "total": 63,
+    "total": 62,
     "success": 62,
-    "failure": 1,
+    "failure": 0,
     "cancelled": 0,
-    "success_rate": 98.4
+    "success_rate": 100.0
   },
   "VulnRadar": {
     "total": 100,
@@ -91,8 +91,8 @@
     "success_rate": 99.0
   },
   "consensus-engine": {
-    "total": 69,
-    "success": 69,
+    "total": 70,
+    "success": 70,
     "failure": 0,
     "cancelled": 0,
     "success_rate": 100.0
@@ -120,10 +120,10 @@
   },
   "patchthisapp": {
     "total": 82,
-    "success": 81,
-    "failure": 1,
+    "success": 82,
+    "failure": 0,
     "cancelled": 0,
-    "success_rate": 98.8
+    "success_rate": 100.0
   },
   "quarry": {
     "total": 24,
