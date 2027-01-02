@@ -1,5 +1,45 @@
 [
   {
+    "repo": "consensus-engine",
+    "workflow": "Ingest & Compute Drift",
+    "run_id": 53299865425,
+    "created_at": "2027-01-02T12:51:15Z",
+    "html_url": "https://github.com/RogoLabs/consensus-engine/actions/runs/53299865425",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "cve.icu",
+    "workflow": "Build and Deploy CVE.ICU",
+    "run_id": 53283041622,
+    "created_at": "2027-01-02T10:12:37Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/53283041622",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "cve.icu",
+    "workflow": "Build and Deploy CVE.ICU",
+    "run_id": 53279978705,
+    "created_at": "2027-01-02T09:43:00Z",
+    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/53279978705",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "RBP",
+    "workflow": "Tests",
+    "run_id": 53157280860,
+    "created_at": "2027-01-01T15:15:26Z",
+    "html_url": "https://github.com/RogoLabs/RBP/actions/runs/53157280860",
+    "error": "Process completed with exit code 1."
+  },
+  {
+    "repo": "CVEForecast",
+    "workflow": "CVE Forecast Daily Update",
+    "run_id": 53157274215,
+    "created_at": "2027-01-01T15:15:23Z",
+    "html_url": "https://github.com/RogoLabs/CVEForecast/actions/runs/53157274215",
+    "error": "Process completed with exit code 1."
+  },
+  {
     "repo": "RBP",
     "workflow": "Tests",
     "run_id": 53154152567,
@@ -37,38 +77,6 @@
     "run_id": 53140032400,
     "created_at": "2027-01-01T12:42:28Z",
     "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/53140032400",
-    "error": "Process completed with exit code 1."
-  },
-  {
-    "repo": "cve.icu",
-    "workflow": "Build and Deploy CVE.ICU",
-    "run_id": 53136697167,
-    "created_at": "2027-01-01T12:12:11Z",
-    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/53136697167",
-    "error": "Process completed with exit code 1."
-  },
-  {
-    "repo": "cve.icu",
-    "workflow": "Build and Deploy CVE.ICU",
-    "run_id": 53133593162,
-    "created_at": "2027-01-01T11:42:56Z",
-    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/53133593162",
-    "error": "Process completed with exit code 1."
-  },
-  {
-    "repo": "cve.icu",
-    "workflow": "Build and Deploy CVE.ICU",
-    "run_id": 53131854726,
-    "created_at": "2027-01-01T11:26:41Z",
-    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/53131854726",
-    "error": "Process completed with exit code 1."
-  },
-  {
-    "repo": "cve.icu",
-    "workflow": "Build and Deploy CVE.ICU",
-    "run_id": 53130314661,
-    "created_at": "2027-01-01T11:12:18Z",
-    "html_url": "https://github.com/RogoLabs/cve.icu/actions/runs/53130314661",
     "error": "Process completed with exit code 1."
   },
   {
@@ -149,14 +157,6 @@
     "run_id": 50634916767,
     "created_at": "2026-12-20T14:03:54Z",
     "html_url": "https://github.com/RogoLabs/RBP/actions/runs/50634916767",
-    "error": "Process completed with exit code 1."
-  },
-  {
-    "repo": "RBP",
-    "workflow": "Tests",
-    "run_id": 50504900833,
-    "created_at": "2026-12-19T15:27:35Z",
-    "html_url": "https://github.com/RogoLabs/RBP/actions/runs/50504900833",
     "error": "Process completed with exit code 1."
   }
 ]
